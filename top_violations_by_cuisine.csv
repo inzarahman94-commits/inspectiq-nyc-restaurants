@@ -1,0 +1,101 @@
+CUISINE DESCRIPTION,VIOLATION DESCRIPTION,Count
+American,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",3687
+American,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,2733
+Chinese,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,2415
+American,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",2379
+Chinese,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",2232
+Chinese,Hot TCS food item not held at or above 140 °F.,2199
+Coffee/Tea,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",2016
+American,"Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",1903
+American,Evidence of mice or live mice in establishment's food or non-food areas.,1775
+Chinese,Evidence of mice or live mice in establishment's food or non-food areas.,1674
+Pizza,Hot TCS food item not held at or above 140 °F.,1549
+Coffee/Tea,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",1462
+Pizza,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,1231
+Chinese,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",1204
+Latin American,Hot TCS food item not held at or above 140 °F.,1090
+Latin American,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,1011
+Coffee/Tea,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,1010
+Latin American,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",1000
+Pizza,Evidence of mice or live mice in establishment's food or non-food areas.,954
+Pizza,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",917
+Caribbean,Hot TCS food item not held at or above 140 °F.,905
+Bakery Products/Desserts,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",858
+Coffee/Tea,"Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",796
+Mexican,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",785
+Latin American,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",778
+Japanese,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",767
+Japanese,Hot TCS food item not held at or above 140 °F.,748
+Mexican,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,743
+Japanese,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",739
+Coffee/Tea,Evidence of mice or live mice in establishment's food or non-food areas.,739
+Italian,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,734
+Italian,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",732
+Mexican,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",727
+Bakery Products/Desserts,Hot TCS food item not held at or above 140 °F.,718
+Pizza,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",712
+Japanese,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,690
+Bakery Products/Desserts,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",685
+Bakery Products/Desserts,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,680
+Caribbean,Evidence of mice or live mice in establishment's food or non-food areas.,674
+Bakery Products/Desserts,Evidence of mice or live mice in establishment's food or non-food areas.,653
+Latin American,Evidence of mice or live mice in establishment's food or non-food areas.,641
+Italian,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",599
+Caribbean,"Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",550
+Mexican,Evidence of mice or live mice in establishment's food or non-food areas.,539
+Caribbean,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,523
+Japanese,Evidence of mice or live mice in establishment's food or non-food areas.,514
+Mexican,Hot TCS food item not held at or above 140 °F.,494
+Chicken,Hot TCS food item not held at or above 140 °F.,459
+Italian,Evidence of mice or live mice in establishment's food or non-food areas.,454
+Donuts,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",454
+Thai,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,429
+"Juice, Smoothies, Fruit Salads","Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",427
+Italian,Hot TCS food item not held at or above 140 °F.,426
+Caribbean,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",421
+Sandwiches,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,412
+Spanish,Hot TCS food item not held at or above 140 °F.,411
+Chicken,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,406
+Chicken,"Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",399
+Chicken,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",391
+Spanish,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,386
+Asian/Asian Fusion,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",382
+Hamburgers,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",378
+Donuts,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",378
+Asian/Asian Fusion,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,376
+Asian/Asian Fusion,Hot TCS food item not held at or above 140 °F.,365
+Asian/Asian Fusion,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",365
+Chicken,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",361
+Korean,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",360
+Sandwiches,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",358
+Thai,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",314
+Hamburgers,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,309
+Indian,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",308
+Spanish,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",308
+Korean,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,307
+Sandwiches,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",303
+Spanish,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",291
+Indian,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,289
+"Juice, Smoothies, Fruit Salads","Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",278
+"Juice, Smoothies, Fruit Salads",Food Protection Certificate (FPC) not held by manager or supervisor of food operations.,277
+Thai,Hot TCS food item not held at or above 140 °F.,276
+Thai,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",275
+Sandwiches,Evidence of mice or live mice in establishment's food or non-food areas.,261
+Donuts,Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.,256
+Korean,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",254
+Asian/Asian Fusion,Evidence of mice or live mice in establishment's food or non-food areas.,254
+Spanish,Evidence of mice or live mice in establishment's food or non-food areas.,252
+Indian,Evidence of mice or live mice in establishment's food or non-food areas.,251
+Indian,Hot TCS food item not held at or above 140 °F.,250
+Hamburgers,"Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",240
+Thai,Evidence of mice or live mice in establishment's food or non-food areas.,236
+Korean,Hot TCS food item not held at or above 140 °F.,236
+Hamburgers,"Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",223
+Donuts,"Sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored.",215
+Donuts,"Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",188
+Korean,Evidence of mice or live mice in establishment's food or non-food areas.,183
+"Juice, Smoothies, Fruit Salads",Evidence of mice or live mice in establishment's food or non-food areas.,180
+Indian,"Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",179
+Sandwiches,"Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",178
+"Juice, Smoothies, Fruit Salads","Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",175
+Hamburgers,Evidence of mice or live mice in establishment's food or non-food areas.,133
